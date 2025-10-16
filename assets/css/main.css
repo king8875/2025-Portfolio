@@ -23,6 +23,8 @@ body.begie {
     height: 100vh;
     top: 0;
 }
+
+
 .intro-sec img {
     position: absolute;
     top: 0;left: 0;
@@ -40,7 +42,9 @@ body.begie {
     align-items: flex-end;
 }
 .intro-sec .intro-inner .intro-tx{
-    font-size: 13vw;
+    display: flex;
+    gap: 2vw;
+    font-size: 17vw;
     font-weight: 700;
     font-family: var(--font-en);
 }

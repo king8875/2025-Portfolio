@@ -1,6 +1,6 @@
 :root{
     --dark: #140d0d;
-    --beige: #f1ebc9;
+    --beige: rgb(255, 252, 225);
     --white: #fff;
     --font-en: 'BebasNeue-Regular','Pretendard', sans-serif;
 }
